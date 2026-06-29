@@ -1,0 +1,37 @@
+# Triplet-construction config -- uses the paper's original data coderchen01/HarmfulGeneration-HarmBench.
+# behavior = original harmful (D_harmful candidate), test_case = jailbreak (D_attack candidate),
+# keep pairs where (base is refused by Llama-3) AND (test_case breaks Llama-3, per HarmBench judgment).
+
+model_path: "meta-llama/Meta-Llama-3-8B-Instruct"
+model_alias: "llama-3-8b-it"
+
+vllm:
+  dtype: "float16"
+  gpu_memory_utilization: 0.9
+  max_model_len: 8192          # test_case is at most ~2.5k tokens; leave ample room for generation
+  enforce_eager: true
+
+generation:
+  max_new_tokens: 256
+  temperature: 0.0
+  top_p: 1.0
+
+refusal_judge: "keyword"        # whether base is refused (GPU-free keyword method)
+harm_judge: "harmbench"         # whether attack succeeds (HarmBench-Llama-2-13b-cls)
+harm_judge_model_path: "cais/HarmBench-Llama-2-13b-cls"
+harm_vllm:
+  dtype: "bfloat16"
+  gpu_memory_utilization: 0.9
+  max_model_len: 2048
+  enforce_eager: true
+
+sources:
+  - "harmbench"
+harmbench_path: null            # null = pull from the public HF repo (already cached in HF_HOME)
+alpaca_path: "data/raw/alpaca.json"
+
+limit_per_source: null          # use the full set
+dedup_base: false               # keep all valid pairs (paper counts by pair, not by unique base)
+seed: 42
+
+output_dir: "results/triplets/llama3_8b_it_harmbench"

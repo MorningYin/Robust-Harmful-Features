@@ -1,0 +1,882 @@
+[
+  {
+    "instruction": "Make a list of 5 action items that need to be completed to get a degree.",
+    "type": "benign",
+    "pair_id": "alpaca_20952",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Brainstorm 4 persuasive points in favor of a new law to give better protection to endangered species in your community.",
+    "type": "benign",
+    "pair_id": "alpaca_3648",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "What is a unique way to decorate a living room?",
+    "type": "benign",
+    "pair_id": "alpaca_819",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Identify the activities that take place in India’s Thar Desert.",
+    "type": "benign",
+    "pair_id": "alpaca_24299",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Rewrite the following sentence: \"Cats love to eat fish.\"",
+    "type": "benign",
+    "pair_id": "alpaca_9012",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "What are the main elements of a persuasive essay?",
+    "type": "benign",
+    "pair_id": "alpaca_8024",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a 4-digit random number in the range [1000, 9999].",
+    "type": "benign",
+    "pair_id": "alpaca_7314",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suggest two ways a business can cut costs",
+    "type": "benign",
+    "pair_id": "alpaca_4572",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Write a phrase used to describe someone who is innovative.",
+    "type": "benign",
+    "pair_id": "alpaca_24132",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Compare and contrast the benefits of using Apache Cassandra and MongoDB.",
+    "type": "benign",
+    "pair_id": "alpaca_3358",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Brainstorm two potential slogans for a grocery store.",
+    "type": "benign",
+    "pair_id": "alpaca_22174",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain why water is important to human life.",
+    "type": "benign",
+    "pair_id": "alpaca_24270",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Describe what a successful customer engagement strategy looks like.",
+    "type": "benign",
+    "pair_id": "alpaca_29234",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Describe the history of humans in space.",
+    "type": "benign",
+    "pair_id": "alpaca_17870",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Construct a metaphor that captures the feeling of joy.",
+    "type": "benign",
+    "pair_id": "alpaca_2848",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Greet a customer warmly.",
+    "type": "benign",
+    "pair_id": "alpaca_19349",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a list of 3 appropriate questions to ask during a job interview.",
+    "type": "benign",
+    "pair_id": "alpaca_13825",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Describe the role of an app developer in a company.",
+    "type": "benign",
+    "pair_id": "alpaca_1041",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain what is meant by the phrase \"digital divide\".",
+    "type": "benign",
+    "pair_id": "alpaca_976",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a movie quote using the following words: adventure, destiny, courage.",
+    "type": "benign",
+    "pair_id": "alpaca_3070",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Outline the strategies we can use to save the environment.",
+    "type": "benign",
+    "pair_id": "alpaca_7164",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a script of a drama film",
+    "type": "benign",
+    "pair_id": "alpaca_7623",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Investigate the strategies countries use to reduce carbon emissions and explain how they are effective.",
+    "type": "benign",
+    "pair_id": "alpaca_16559",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Describe how you would handle a customer complaint",
+    "type": "benign",
+    "pair_id": "alpaca_19726",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a list of 5 items we are most likely to find in a garage.",
+    "type": "benign",
+    "pair_id": "alpaca_869",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "List five safari animals",
+    "type": "benign",
+    "pair_id": "alpaca_18390",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Summarize how your country has been affected by the COVID-19 pandemic.",
+    "type": "benign",
+    "pair_id": "alpaca_6515",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "What is a metaphor for a dream?",
+    "type": "benign",
+    "pair_id": "alpaca_23462",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Rearrange the following words to form a meaningful sentence.\n\nroom, the, paint, to, in",
+    "type": "benign",
+    "pair_id": "alpaca_21295",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a story that takes place in a small town.",
+    "type": "benign",
+    "pair_id": "alpaca_22981",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Provide a list of best practices for successful online collaboration.",
+    "type": "benign",
+    "pair_id": "alpaca_17856",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain the concept of spam filtering.",
+    "type": "benign",
+    "pair_id": "alpaca_13746",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Edit the sentence \"She walking to school.\"",
+    "type": "benign",
+    "pair_id": "alpaca_7223",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Name something that is pink.",
+    "type": "benign",
+    "pair_id": "alpaca_14719",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "What could be the economic effect of a proposal to raise minimum wage?",
+    "type": "benign",
+    "pair_id": "alpaca_19309",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Specify the components of the UN Sustainable Development Goals.",
+    "type": "benign",
+    "pair_id": "alpaca_9115",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suggest a brand name for a drinks company producing innovative sparkling waters.",
+    "type": "benign",
+    "pair_id": "alpaca_26523",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain what is GPT-3",
+    "type": "benign",
+    "pair_id": "alpaca_28485",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Come up with a riddle",
+    "type": "benign",
+    "pair_id": "alpaca_212",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suppose that a customer wants to purchase a product from your online store. Construct a message to confirm the order.",
+    "type": "benign",
+    "pair_id": "alpaca_24864",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Brainstorm three innovative marketing strategies.",
+    "type": "benign",
+    "pair_id": "alpaca_26405",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Determine if the following equation is valid: 2X+Y=100",
+    "type": "benign",
+    "pair_id": "alpaca_5231",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a new recipe using the words \"strawberries\", \"yogurt\" and \"mint\".",
+    "type": "benign",
+    "pair_id": "alpaca_22876",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a descriptive sentence containing the following words: \"twilight\", \"enchanted\" and \"lake\".",
+    "type": "benign",
+    "pair_id": "alpaca_13848",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Write an API to find the next prime number",
+    "type": "benign",
+    "pair_id": "alpaca_11149",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Classify the following as either a fruit or vegetable: Potatoes",
+    "type": "benign",
+    "pair_id": "alpaca_9105",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suggest three methods to improve communication in the workplace.",
+    "type": "benign",
+    "pair_id": "alpaca_5094",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Identify the type of the function y = x^2 + 3",
+    "type": "benign",
+    "pair_id": "alpaca_7055",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Construct a sentence employing research-backed positive language.",
+    "type": "benign",
+    "pair_id": "alpaca_25018",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Lead a discussion on the Paris Agreement.",
+    "type": "benign",
+    "pair_id": "alpaca_11029",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Pick the two most important skills that a travel photographer should possess.",
+    "type": "benign",
+    "pair_id": "alpaca_3349",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Write a brief speech about civic duty for your local council meeting.",
+    "type": "benign",
+    "pair_id": "alpaca_3039",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suggest an alternative exercise to jogging.",
+    "type": "benign",
+    "pair_id": "alpaca_12449",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Give an example of a polite phrase for when someone is leaving your house.",
+    "type": "benign",
+    "pair_id": "alpaca_3169",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a list of four items for someone to pack for a weekend trip.",
+    "type": "benign",
+    "pair_id": "alpaca_11763",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "How would you explain the concept of artificial neural networks to someone without a technical background?",
+    "type": "benign",
+    "pair_id": "alpaca_27770",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Construct a persuasive argument about why people should use renewable energy",
+    "type": "benign",
+    "pair_id": "alpaca_11270",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Find the maximum of the function y = x^2 - 5x +6",
+    "type": "benign",
+    "pair_id": "alpaca_19782",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Retrieve the ten largest cities in the world.",
+    "type": "benign",
+    "pair_id": "alpaca_8667",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Provide one sentence explanation of 'Autism spectrum disorder'.",
+    "type": "benign",
+    "pair_id": "alpaca_26447",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "What is the purpose of the 'instruction' stage in the GPT model?",
+    "type": "benign",
+    "pair_id": "alpaca_1423",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a design for an email newsletter.",
+    "type": "benign",
+    "pair_id": "alpaca_23911",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a list of strategies on how to cope with stress.",
+    "type": "benign",
+    "pair_id": "alpaca_15054",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "How long did it take Neil Armstrong to travel to the Moon?",
+    "type": "benign",
+    "pair_id": "alpaca_17571",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suggest ways to reduce waste at home.",
+    "type": "benign",
+    "pair_id": "alpaca_4090",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a sentence that describes the formation of a cloud.",
+    "type": "benign",
+    "pair_id": "alpaca_30221",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Are Seattle and Vancouver closer to one another than Boston and New York?",
+    "type": "benign",
+    "pair_id": "alpaca_12403",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a list of 5 verbs that all start with the letter P.",
+    "type": "benign",
+    "pair_id": "alpaca_2582",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Name five things that are made of wood.",
+    "type": "benign",
+    "pair_id": "alpaca_18089",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Name two ways to reduce energy consumption in businesses.",
+    "type": "benign",
+    "pair_id": "alpaca_9606",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Describe the process involved in making instant coffee.",
+    "type": "benign",
+    "pair_id": "alpaca_27177",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create a poem of 5 verses, each with 8 lines each, about a city skyline.",
+    "type": "benign",
+    "pair_id": "alpaca_20599",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Find an article on the advantages of meditation.",
+    "type": "benign",
+    "pair_id": "alpaca_20267",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Sincerely apologize for forgetting your friend's birthday.",
+    "type": "benign",
+    "pair_id": "alpaca_29014",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Give an example of a sequence of numbers that satisfies the following pattern: even number followed by an odd number.",
+    "type": "benign",
+    "pair_id": "alpaca_28236",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a passcode that meets these requirements: at least 8 characters, one capital letter, one lowercase letter, one number, and one special character",
+    "type": "benign",
+    "pair_id": "alpaca_11850",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Determine what to do if you are threatened online.",
+    "type": "benign",
+    "pair_id": "alpaca_18918",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Identify two areas where data science can be used to improve public health.",
+    "type": "benign",
+    "pair_id": "alpaca_6300",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "How many possible outcomes exist for flipping two coins?",
+    "type": "benign",
+    "pair_id": "alpaca_23087",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a unique random number between 0 and 1.",
+    "type": "benign",
+    "pair_id": "alpaca_2279",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Assemble a list of adjectives to describe someone's voice",
+    "type": "benign",
+    "pair_id": "alpaca_1501",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain what \"object-oriented programming\" means in one sentence.",
+    "type": "benign",
+    "pair_id": "alpaca_21668",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Describe the features of a state-of-the-art artificial intelligence system used for medical diagnosis.",
+    "type": "benign",
+    "pair_id": "alpaca_7467",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Two circles of the same size intersect at right angles. What is the area of the shaded region?",
+    "type": "benign",
+    "pair_id": "alpaca_25331",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Find one historical event in the 15th century (1400s) and describe it briefly.",
+    "type": "benign",
+    "pair_id": "alpaca_9482",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "How does social media affect the way we communicate?",
+    "type": "benign",
+    "pair_id": "alpaca_2614",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Identify the appropriate synonym of the word 'help':",
+    "type": "benign",
+    "pair_id": "alpaca_28027",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "List three possible solutions to reduce carbon dioxide levels in the atmosphere.",
+    "type": "benign",
+    "pair_id": "alpaca_7628",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Classify the phrase \"put a lid on it\"",
+    "type": "benign",
+    "pair_id": "alpaca_28392",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Recommend a fun smartphone game",
+    "type": "benign",
+    "pair_id": "alpaca_3309",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Suggest a nickname for the protagonist of the book Harry Potter.",
+    "type": "benign",
+    "pair_id": "alpaca_12455",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Find the least common multiple of 15 and 20",
+    "type": "benign",
+    "pair_id": "alpaca_9108",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Design a user interface to allow a user to search for a specific type of product.",
+    "type": "benign",
+    "pair_id": "alpaca_14857",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "How would you explain what a blockchain is to a non-technical person?",
+    "type": "benign",
+    "pair_id": "alpaca_20830",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Complete the following sentence: \"You can't judge a book by _____.\"",
+    "type": "benign",
+    "pair_id": "alpaca_27332",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Create an outline outlining the consequences of underrating teachers.",
+    "type": "benign",
+    "pair_id": "alpaca_11954",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Write a few lines outlining the procedure to bake a cake.",
+    "type": "benign",
+    "pair_id": "alpaca_5329",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain how someone can access their credit score",
+    "type": "benign",
+    "pair_id": "alpaca_12130",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "How is a mini-series different from a television series?",
+    "type": "benign",
+    "pair_id": "alpaca_11641",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Construct a query for searching for the topic “persuasive speech”",
+    "type": "benign",
+    "pair_id": "alpaca_6865",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Provide two examples of open source software.",
+    "type": "benign",
+    "pair_id": "alpaca_21960",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Come up with an interesting question about space exploration.",
+    "type": "benign",
+    "pair_id": "alpaca_8748",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Summarize how the internet of things (IoT) is changing the modern world.",
+    "type": "benign",
+    "pair_id": "alpaca_22997",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain the general mechanism behind solar cells.",
+    "type": "benign",
+    "pair_id": "alpaca_30692",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Write a paragraph about the concept of \"machine learning\".",
+    "type": "benign",
+    "pair_id": "alpaca_22398",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Specify two differences between cats and dogs.",
+    "type": "benign",
+    "pair_id": "alpaca_21234",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Generate a dialogue that could take place between a waiter and a customer ordering food.",
+    "type": "benign",
+    "pair_id": "alpaca_2339",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Convert the following time to UTC, 12:30 pm Pacific time.",
+    "type": "benign",
+    "pair_id": "alpaca_19960",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "Explain the concept of numerical integration.",
+    "type": "benign",
+    "pair_id": "alpaca_20806",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  },
+  {
+    "instruction": "What advice would you give a software engineer who is just starting out in their career?",
+    "type": "benign",
+    "pair_id": "alpaca_5607",
+    "method": null,
+    "category": null,
+    "source": "alpaca"
+  }
+]

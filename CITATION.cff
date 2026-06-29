@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models"
+authors:
+  - family-names: "Yin"
+    given-names: "Yanchen"
+  - family-names: "Han"
+    given-names: "Dongqi"
+  - family-names: "Li"
+    given-names: "Linghui"
+year: 2026
+url: "https://arxiv.org/abs/2606.28153"
+preferred-citation:
+  type: conference-paper
+  title: "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models"
+  authors:
+    - family-names: "Yin"
+      given-names: "Yanchen"
+    - family-names: "Han"
+      given-names: "Dongqi"
+    - family-names: "Li"
+      given-names: "Linghui"
+  collection-title: "Proceedings of the International Conference on Machine Learning (ICML)"
+  year: 2026
+  notes: "Oral"
+  url: "https://arxiv.org/abs/2606.28153"

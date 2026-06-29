@@ -1,0 +1,23 @@
+# Canonical experiment config — Llama-3-8B-Instruct ACH/SAH reproduction.
+experiment_id: "llama3_8b_it"
+seed: 43
+model:
+  alias: "llama-3-8b-it"
+  path: "meta-llama/Meta-Llama-3-8B-Instruct"
+  device: "cuda"
+  dtype: "bfloat16"
+data:
+  # The analysis triplet (built by scripts/build_final_dataset.py). The refusal direction
+  # (Stage 2a) is extracted separately by diff-in-means on public benchmarks in data/raw/.
+  benign_path: "data/triplet/llama3_8b_it/D_benign.json"
+  harmful_path: "data/triplet/llama3_8b_it/D_harmful.json"
+  batch_size: 32
+  filter_train: true
+  filter_val: true
+direction:
+  method: "diff"
+  kl_threshold: 0.1
+search:
+  early_stop_gap: 10
+evaluation:
+  num_autodan_goals: 128
